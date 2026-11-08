@@ -209,6 +209,27 @@ export const mockData = {
           "url": "http://www.mc100.com.cn/",
           "description": "北京丽明科技有限公司 - LED控制系统解决方案",
           "icon": ""
+        },
+        {
+          "id": "site-1794126803414",
+          "name": "微耀科技",
+          "url": "http://www.microshine.net/",
+          "description": "微耀科技",
+          "icon": ""
+        },
+        {
+          "id": "site-1794126885382",
+          "name": "清源科技",
+          "url": "https://www.gzqyinfo.cn/",
+          "description": "广州清源科技-专注LED工业控制系统解决方案",
+          "icon": "https://www.faviconextractor.com/favicon/www.gzqyinfo.cn"
+        },
+        {
+          "id": "site-1794127137154",
+          "name": "德普达",
+          "url": "https://www.ledall.com/",
+          "description": "南京德普达电子技术有限公司",
+          "icon": ""
         }
       ]
     },
